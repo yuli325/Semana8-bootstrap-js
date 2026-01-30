@@ -1,0 +1,17 @@
+body { 
+    background-color: #d4e2e9;
+}
+
+h2 {
+    color: #0c0f15;
+}
+
+footer {
+    margin-top: 40px;
+}
+
+/* ===== Estilos para el carrusel ===== */
+.imagen-carrusel {
+    height: 400px;
+    object-fit: cover;
+}
